@@ -42,7 +42,7 @@ Hoje, Semana, Ano, Linhas, Companheiro, costura do dia, abertura, repetições, 
 
 **Está boa quando:** uma mudança feita em um aparelho aparece no outro em até 15 segundos, e uma semana de uso alternado não perde nem duplica nada.
 
-### 3. Instalador em forma de lata (0.3) — compilado, falta testar
+### 3. Instalador em forma de lata (0.3) — publicado
 
 - Uma lata de biscoito com o planner dentro, que instala, atualiza e remove.
 - Escolha de pasta clara, já na primeira tela.

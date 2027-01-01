@@ -1,6 +1,12 @@
 # Mudanças
 
-## 0.3.0 — Em desenvolvimento
+## 0.3.1 — Em desenvolvimento
+
+- **Android:** ferramentas de compilação e biblioteca do Kotlin atualizadas. Nada muda no uso.
+
+## 0.3.0 — 2027-01-01
+
+Primeira release publicada.
 
 - **Introdução no celular:** na primeira vez, você puxa um botão, a noite costurada se abre e ele vira o sol de 2027. Nos outros dias, uma abertura de um segundo. Dá para rever nos Ajustes.
 - **Instalador novo:** uma lata de biscoito com o planner dentro. Cada forminha é um mês que enche enquanto instala.
