@@ -16,8 +16,9 @@ São os mesmos do Tokibi Desktop e do Tokibi CAM.
 | --- | --- | --- |
 | `gerar-apk.bat` | Monta a interface, compila e oferece instalar pelo cabo USB | `target/instaladores/TokibiPlanner-<versão>.apk` |
 | `gerar-windows.bat` | Monta a interface, compila o Planner e o põe dentro do [instalador](visao-geral.md#instalador-do-windows-appsinstalador) | `target/instaladores/TokibiPlanner_<versão>_x64-setup.exe` |
+| `preparar-release.bat` | Junta os dois para uma [release](../releases.md), com [SBOM e Grype](../seguranca/sbom.md) | `target/release-prep/v<versão>` |
 
-Na primeira vez, os dois baixam o que falta. Se a janela for fechada no meio da instalação, a próxima rodada refaz. O registro completo fica em `target/logs`.
+Na primeira vez, os dois primeiros baixam o que falta. Se a janela for fechada no meio da instalação, a próxima rodada refaz. O registro completo fica em `target/logs`.
 
 O APK usa a chave de teste do Android, criada em cada PC. Serve para instalar no próprio celular. Um APK feito em outro PC não atualiza este: seria preciso guardar uma cópia, desinstalar e juntar de novo.
 
