@@ -2,6 +2,13 @@
 
 ## 2027-01-01
 
+### Releases, SBOM e Grype
+
+- **Padrão:** [texto, número e passo a passo](docs/releases.md) no formato do Tokibi Desktop.
+- **`preparar-release.bat`:** junta instalador e APK, gera o SBOM em CycloneDX 1.5, roda o Grype e calcula os hashes. Para se um arquivo for mais antigo que o código.
+- **Conferido:** o gerador do SBOM com os `Cargo.lock`, o instalador e o APK de verdade, mas com o Cargo simulado. O conteúdo do APK foi aberto para confirmar que só há o Kotlin dentro.
+- **No PC do Bryan:** o script rodou inteiro na primeira vez e instalou o Grype 0.124.0. Nenhuma falha conhecida na v0.3.0.
+
 ### Repositório no GitHub
 
 - **Branches:** `main` e `bcristovam-dev`, como no Tokibi Desktop. O repositório é público.

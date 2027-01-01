@@ -9,6 +9,7 @@ O instalador em forma de lata compilou e está em `target/instaladores`. O APK 0
 1. Ver a introdução completa em Ajustes › **Ver a introdução**. Ao abrir o app, aparece só a de um segundo, porque o caderno já existe.
 2. Abrir o instalador do Windows com o Planner aberto. Ele deve achar a 0.2.0, pedir para fechar e manter o caderno. Antes, guarde uma cópia nos Ajustes.
 3. Conferir depois: atalhos, **Aplicativos instalados** do Windows, instalar em outro disco, uma pasta em Arquivos de Programas e remover guardando o caderno.
+4. Publicar a v0.3.0, seguindo [Releases](docs/releases.md). Os quatro arquivos já estão prontos, e o Grype não achou falhas. O texto está em `target/release-prep/v0.3.0/RELEASE_NOTES.md`.
 
 ## Falta saber
 

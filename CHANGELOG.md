@@ -9,7 +9,7 @@
 - **Remover:** dá para guardar o caderno ou apagar tudo.
 - **Abrir junto com o Windows:** opção do instalador. O Planner fica ao lado do relógio, sem abrir a janela.
 
-## 0.2.0 — Em desenvolvimento
+## 0.2.0 — Não publicada
 
 - **Celular e computador juntos:** conecte por QR Code ou código e os dois ficam com o mesmo caderno pelo Wi-Fi, sem conta.
 - **Segundo aparelho sem recomeçar:** a abertura tem "Já uso o Planner no computador" ou "no celular".
@@ -18,7 +18,7 @@
 - **Windows:** abrir o atalho de novo traz a janela que já existe.
 - **Ícone novo:** o companheiro com olho de botão, no Windows, no celular e nas notificações.
 
-## 0.1.0 — Em desenvolvimento
+## 0.1.0 — Não publicada
 
 Primeira versão, para Windows e Android.
 
