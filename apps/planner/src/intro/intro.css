@@ -1,0 +1,27 @@
+/* Introdução. Fica por cima de tudo, do tamanho do app. `--u` é 1 em um celular de 390 px e acompanha o desenho. */
+.intro { position: absolute; z-index: 30; inset: 0; overflow: hidden; background: #1d1838; color: #fff3dc; text-align: center; user-select: none; touch-action: none; }
+.intro canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.intro-frase, .intro-dica, .intro-titulo { position: absolute; right: 24px; left: 24px; pointer-events: none; }
+.intro-frase { top: 20%; font: 400 max(18px, calc(27px * var(--u, 1)))/1.15 "Bagel Fat One", Inter, sans-serif; text-shadow: 0 2px 6px rgb(10 4 30 / 60%); animation: intro-vem .7s .5s both; transition: opacity .3s; }
+.intro-frase.foi { opacity: 0; }
+.intro-dica { top: 80%; height: 0; font-weight: 700; font-size: max(14px, calc(16px * var(--u, 1))); opacity: 0; transform: translateY(10px); transition: opacity .3s, transform .3s; }
+.intro-dica.veio { opacity: 1; transform: none; }
+.intro-dica p { position: absolute; top: calc(60px * var(--u, 1)); right: 0; left: 0; }
+.intro-dica svg { position: absolute; bottom: calc(58px * var(--u, 1)); left: calc(50% - 20px * var(--u, 1)); width: calc(40px * var(--u, 1)); height: calc(48px * var(--u, 1)); fill: none; stroke: #ffb940; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 2px 2px rgb(10 4 30 / 70%)); }
+.intro-dica path { animation: intro-sobe 1.5s infinite; } .intro-dica path:nth-child(2) { animation-delay: -.18s; } .intro-dica path:nth-child(3) { animation-delay: -.36s; }
+.intro-botao { position: absolute; left: 50%; width: 120px; height: 120px; margin: -60px; border-radius: 50%; cursor: grab; touch-action: none; }
+.intro-titulo { top: 36%; color: #2a1030; }
+.intro-titulo h1 { font-size: max(22px, calc(40px * var(--u, 1))); text-shadow: 0 2px 0 rgb(255 246 224 / 70%); animation: intro-pula .7s cubic-bezier(.3, 1.6, .5, 1) both; }
+.intro-titulo p { margin-top: 4px; font-weight: 700; font-size: max(13px, calc(17px * var(--u, 1))); animation: intro-vem .6s .5s both; }
+.intro-comecar { position: absolute; bottom: max(5%, calc(env(safe-area-inset-bottom) + 20px)); left: 50%; min-width: 210px; translate: -50% 0; animation: intro-pula .6s cubic-bezier(.3, 1.6, .5, 1) both; }
+.intro-pular { position: absolute; top: max(12px, env(safe-area-inset-top)); right: 12px; min-width: 64px; min-height: 44px; padding: 0 14px; border-radius: 22px; background: rgb(20 10 40 / 45%); font-weight: 700; font-size: 14px; }
+.intro.dia .intro-pular { top: max(70px, env(safe-area-inset-top)); }
+.intro [hidden] { display: none; }
+.intro-curta { display: grid; background: none; place-items: center; }
+.intro-curta i { position: absolute; top: -4%; bottom: -4%; width: calc(50% + 5px); background: url("arte/mesa/feltro.webp") 0 0 / 300px, #2b2450; }
+.intro-curta i:nth-child(1) { left: -3px; border-right: 4px dashed #ff6f86; } .intro-curta i:nth-child(2) { right: -3px; }
+.intro-curta img { position: relative; width: 104px; filter: drop-shadow(0 8px 8px rgb(6 2 18 / 50%)); }
+@keyframes intro-vem { from { opacity: 0; transform: translateY(12px); } }
+@keyframes intro-pula { from { opacity: 0; transform: scale(.6); } }
+@keyframes intro-sobe { 0%, 100% { opacity: .25; } 40% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .intro * { animation: none !important; transition: none !important; } }

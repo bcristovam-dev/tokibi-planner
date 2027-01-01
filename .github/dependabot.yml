@@ -1,0 +1,47 @@
+# Atualizações de bibliotecas, uma vez por semana. Os pull requests chegam na branch main.
+# Mudanças pequenas vêm juntas em um só por grupo; uma versão principal vem separada, porque pode quebrar algo.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directories:
+      - "/apps/planner"
+      - "/apps/windows"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "America/Sao_Paulo"
+    groups:
+      npm-pequenas:
+        update-types: ["minor", "patch"]
+
+  # O Planner e o instalador dele sobem juntos, para os dois usarem as mesmas versões.
+  - package-ecosystem: "cargo"
+    directories:
+      - "/apps/windows/src-tauri"
+      - "/apps/instalador"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "America/Sao_Paulo"
+    groups:
+      rust-pequenas:
+        # `windows` muda assinaturas de funções até em versão menor, então vem separada.
+        exclude-patterns: ["windows"]
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "gradle"
+    directory: "/apps/android"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "America/Sao_Paulo"
+    groups:
+      android-pequenas:
+        update-types: ["minor", "patch"]
+    ignore:
+      # Uma versão principal do plugin do Android exige trocar o SDK e o JDK junto. Essa troca é feita à mão.
+      - dependency-name: "com.android.*"
+        update-types: ["version-update:semver-major"]

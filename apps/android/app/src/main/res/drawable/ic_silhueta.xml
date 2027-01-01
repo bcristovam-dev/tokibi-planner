@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Versão de uma cor, usada nos ícones temáticos. Os olhos são vazados. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.135" android:scaleY="0.135" android:translateX="19.44" android:translateY="19.44">
+        <path android:fillColor="#FFFFFF" android:pathData="M136,226C88,190 78,126 108,60C124,112 160,138 216,152Q236,142 256,142T296,152C352,138 388,112 404,60C434,126 424,190 376,226Q420,262 420,322V400Q420,452 368,452H144Q92,452 92,400V322Q92,262 136,226ZM158,306a30,46 0 1,0 60 0a30,46 0 1,0 -60 0ZM272,306a56,56 0 1,0 112 0a56,56 0 1,0 -112 0Z" android:fillType="evenOdd" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="22" android:strokeLineCap="round" android:pathData="M306,284L350,328M350,284L306,328" />
+    </group>
+</vector>

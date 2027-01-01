@@ -1,0 +1,12 @@
+{
+  "name": "tokibi-planner-windows",
+  "private": true,
+  "version": "0.3.0",
+  "scripts": {
+    "dev": "tauri dev",
+    "instalador": "node ../instalador/montar.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1"
+  }
+}

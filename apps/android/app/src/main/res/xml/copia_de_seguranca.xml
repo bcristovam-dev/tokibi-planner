@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12 em diante: só o caderno entra na cópia de segurança da conta da pessoa. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="file" path="caderno.json" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="caderno.json" />
+    </device-transfer>
+</data-extraction-rules>

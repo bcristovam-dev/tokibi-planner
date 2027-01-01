@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- As três faixas do varal: manhã, tarde e noite. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="46">
+                <item android:offset="0" android:color="#2FA7B4" />
+                <item android:offset="1" android:color="#8FE0DC" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M0,43C19,35 40,37 61,43S93,48 108,41V108H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="37" android:endX="0" android:endY="84">
+                <item android:offset="0" android:color="#FFC05C" />
+                <item android:offset="1" android:color="#FF8A4C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M0,82C19,74 40,76 61,82S93,87 108,80V108H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="76" android:endX="0" android:endY="108">
+                <item android:offset="0" android:color="#5A48B4" />
+                <item android:offset="1" android:color="#2C1D66" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

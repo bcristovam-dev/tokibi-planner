@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone do app: cada celular recorta o fundo e o rosto no próprio formato. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_fundo" />
+    <foreground android:drawable="@drawable/ic_frente" />
+    <monochrome android:drawable="@drawable/ic_silhueta" />
+</adaptive-icon>

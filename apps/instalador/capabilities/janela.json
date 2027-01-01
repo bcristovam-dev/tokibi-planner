@@ -1,0 +1,24 @@
+{
+  "$schema": "gen/schemas/desktop-schema.json",
+  "identifier": "janela",
+  "description": "A janela do instalador confere a pasta, instala, remove e controla a si mesma. Nada além disso.",
+  "windows": [
+    "lata"
+  ],
+  "permissions": [
+    "allow-janela-inicio",
+    "allow-janela-pronta",
+    "allow-janela-arrastar",
+    "allow-janela-minimizar",
+    "allow-janela-fechar",
+    "allow-janela-recortar",
+    "allow-pasta-conferir",
+    "allow-pasta-escolher",
+    "allow-planner-aberto",
+    "allow-instalar",
+    "allow-cancelar",
+    "allow-remover",
+    "allow-abrir-planner",
+    "allow-abrir-pasta"
+  ]
+}

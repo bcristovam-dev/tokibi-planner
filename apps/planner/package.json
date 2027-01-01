@@ -1,0 +1,16 @@
+{
+  "name": "tokibi-planner",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node build.mjs --servir",
+    "build": "tsc -p . && node build.mjs",
+    "check": "tsc -p .",
+    "test": "node --test testes/nucleo.test.ts"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}

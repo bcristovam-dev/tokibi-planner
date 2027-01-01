@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Planner" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/moldura</item>
+        <item name="android:statusBarColor">@color/moldura</item>
+        <item name="android:navigationBarColor">@color/madeira</item>
+    </style>
+    <color name="moldura">#221F2E</color>
+    <color name="madeira">#8F5A30</color>
+</resources>
