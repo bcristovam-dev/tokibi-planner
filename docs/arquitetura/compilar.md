@@ -6,7 +6,7 @@
 | --- | --- |
 | Interface | Node.js 22.18 ou mais novo |
 | Windows | Node.js e Rust |
-| Android | JDK 17 e Android SDK 34 |
+| Android | JDK 17 e Android SDK 34, com Build Tools 35 |
 
 São os mesmos do Tokibi Desktop e do Tokibi CAM.
 
@@ -21,6 +21,18 @@ São os mesmos do Tokibi Desktop e do Tokibi CAM.
 Na primeira vez, os dois primeiros baixam o que falta. Se a janela for fechada no meio da instalação, a próxima rodada refaz. O registro completo fica em `target/logs`.
 
 O APK usa a chave de teste do Android, criada em cada PC. Serve para instalar no próprio celular. Um APK feito em outro PC não atualiza este: seria preciso guardar uma cópia, desinstalar e juntar de novo.
+
+## Atualizar o Android
+
+Estas três versões só funcionam em certas combinações, então sobem juntas e à mão:
+
+| Peça | Versão | Onde muda |
+| --- | --- | --- |
+| Plugin do Android | 8.13.2 | `apps/android/build.gradle.kts` |
+| Kotlin | 2.3.21 | `apps/android/build.gradle.kts` |
+| Gradle | 8.13 | `apps/android/gradle/wrapper/gradle-wrapper.properties` |
+
+Antes de trocar uma delas, confira as tabelas do [plugin do Android](https://developer.android.com/build/releases/about-agp) e do [Kotlin](https://kotlinlang.org/docs/gradle-configure-project.html). O Dependabot só propõe correções dessas três.
 
 ## Desenvolver
 

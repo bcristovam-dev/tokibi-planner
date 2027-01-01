@@ -42,6 +42,11 @@ updates:
       android-pequenas:
         update-types: ["minor", "patch"]
     ignore:
-      # Uma versão principal do plugin do Android exige trocar o SDK e o JDK junto. Essa troca é feita à mão.
+      # Plugin do Android, Kotlin e Gradle só funcionam em certas combinações, e o Dependabot não as conhece.
+      # Ele cuida das correções; o resto sobe à mão, os três juntos. Avisos de segurança continuam chegando.
       - dependency-name: "com.android.*"
-        update-types: ["version-update:semver-major"]
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      - dependency-name: "org.jetbrains.kotlin.*"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      - dependency-name: "gradle-wrapper"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]

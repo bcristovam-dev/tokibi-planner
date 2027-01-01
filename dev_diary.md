@@ -2,6 +2,17 @@
 
 ## 2027-01-01
 
+### 0.3.1: ferramentas do Android
+
+- **Motivo:** o Dependabot propôs, em dois pull requests separados, versões que não funcionam juntas. O Kotlin 2.5.0 pede Gradle 8.14, e o plugin 8.13.2 só garante suporte até o Kotlin 2.3.
+- **Escolha:** plugin 8.13.2, Kotlin 2.3.21 e Gradle 8.13. O bloco `kotlinOptions` virou `compilerOptions`, e as Build Tools passaram para a 35.
+- **Dependabot:** para essas três peças, ele só propõe correções.
+- **Não conferido:** o APK ainda não foi compilado com as versões novas.
+
+### v0.3.0 publicada
+
+- Primeira release, com instalador, APK, SBOM e hashes. O Bryan testou o instalador antes de publicar.
+
 ### Releases, SBOM e Grype
 
 - **Padrão:** [texto, número e passo a passo](docs/releases.md) no formato do Tokibi Desktop.

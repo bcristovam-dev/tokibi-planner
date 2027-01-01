@@ -37,7 +37,7 @@ Os arquivos prontos saem em `target/instaladores`. Precisa dos mesmos programas 
 
 ## Branches
 
-O trabalho acontece em `bcristovam-dev` e entra em `main` por pull request. O [Dependabot](.github/dependabot.yml) procura atualizações de npm, Rust e Gradle toda segunda-feira e abre os pull requests em `main`.
+O trabalho acontece em `bcristovam-dev` e entra em `main` por pull request. O [Dependabot](.github/dependabot.yml) procura atualizações de npm, Rust e Android toda segunda-feira e abre os pull requests em `main`.
 
 ## Créditos
 
